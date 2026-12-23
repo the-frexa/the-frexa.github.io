@@ -65,7 +65,7 @@ As your program becomes more and more complex, it is better to separate your cod
 
 Mathematically, a deterministic finite state machine or a deterministic finite automaton is a quintuple
 
-![eq](http://www.sciweavers.org/upload/Tex2Img_1664708273/render.png)
+$$(\Sigma, S, s_0, \delta, F)$$
 
 > Well that's scary, let us unpack the tuple
 
@@ -123,6 +123,6 @@ Thus, a finite walk(sequence of states and state-transitions) from the source $S
 
 Now that we have gotten an idea of what a Finite State Machine is, look out for the upcoming post on the other classes of Automata.
 
-![JerryJumbo3-1-.jpg](assets/images/JerryJumbo3-1-.jpg)
+![JerryJumbo3-1-.jpg](/assets/images/JerryJumbo3-1-.jpg)
 
 _Thanks for reading! I hope you’ve enjoyed reading this article. You can find me on_ [_Linkedin_](https://www.linkedin.com/in/s-rohan/) _and_ [_GitHub_](http://github.com/Rohan-Witty).
